@@ -452,7 +452,7 @@ const Leaderboard: React.FC = () => {
                     exit={{ opacity: 0, scale: 0.95 }}
                     whileHover={{ scale: 1.01, x: 2 }}
                     whileTap={{ scale: 0.99 }}
-                    onClick={() => router.push(`/kitbattle/player/${item.name}`)}
+                    onClick={() => router.push(`/player/${item.name}`)}
                     className={`group relative flex items-center p-3 rounded-xl transition-all duration-300 border hover:shadow-md cursor-pointer ${
                       index < 3 
                         ? 'bg-gradient-to-r from-slate-50 to-white dark:from-white/5 dark:to-transparent border-slate-200 dark:border-white/10' 
